@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <link rel="stylesheet" href="fruits_website.css">
+    <script src="fruits_website.js"></script>
+    
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+        <h2 class="store"> Fresh Fruits Store</h2>
+        
+       <a href="#Home">Home</a>
+            <a href="#Items" >Fruits</a>
+             <a href="#About">About</a>
+             <a href="#Contact">Contact</a> 
+        </nav>
+   </header>
+
+   <selection id="home" class="search">
+    <h2 class="top"> Healthy & Fresh Fruits Delivered to You! </h2>
+    <p>Buy Oragnic Fruits at Best Price!</p>
+
+    <input type="text"  placeholder="Search for Fruits" id="something">
+    <button type="submit" id="submit">search</button>
+   </selection>
+
+
+       <section id="Items" class="fruit_items">
+        <h2 class="list"> Our Fruits </h2> 
+        <div class="fresh_fruits">
+            <div class="Oragnic">
+                <img src="https://t4.ftcdn.net/jpg/16/25/65/19/240_F_1625651951_yH6ujssHBQOIbpy2Hf0XaWk5toVaVcQf.jpg">
+                  <h3> Orange</h3>
+                  <p>&#8377; 40/kg</p> 
+                  <button  class="button" onclick="AddToCard('Orange',40)"> Add to Card</button>
+            </div>
+ 
+            <div class="Oragnic">
+                <img src="https://t4.ftcdn.net/jpg/14/88/12/83/240_F_1488128358_FJeLi2hX0W1jlYyBC1F3q7yfuhI0lRNo.jpg">
+                <h3>Grapes</h3>
+                <p>&#8377;50/kg</p>
+                 <button  class="button" onclick="AddToCard('Grapes',50)"> Add to Card</button>
+            </div>
+
+            <div class="Oragnic">
+                <img src="https://t3.ftcdn.net/jpg/00/26/76/50/240_F_26765053_pRDiXJPktT6uhzr2YjfqiVP3PTg8wEgc.jpg">
+                <h3>Pomegranate</h3>
+                <p>&#8377;46/kg</p>
+                 <button class="button" onclick="AddToCard('Pomegranate',46)"> Add to Card</button>
+            </div>
+
+            <div class="Oragnic">
+                <img src="https://t4.ftcdn.net/jpg/14/45/22/13/240_F_1445221388_NtP8Rngu89MD74fLHu9lnskItzQzEIsx.jpg" height="250px" width="350px">
+                <h3>Kiwi</h3>
+                <p>&#8377;150/kg</p>
+                 <button class="button" onclick="AddToCard('kiwi',150)"> Add to Card</button>
+            </div>
+
+            <div class="Oragnic">
+                <img src="https://t4.ftcdn.net/jpg/15/27/80/01/240_F_1527800196_WtjgCTmsz72YQWvDE1mYq8J51XzyICm7.jpg" height="250px" width="350px">
+                <h3>muskmelon</h3>
+                <p>&#8377;48/-</p>
+                 <button class="button" onclick="AddToCard('muskmelon',48)"> Add to Card</button>
+            </div>
+
+            <div class="Oragnic">
+                <img src="https://t3.ftcdn.net/jpg/16/99/64/52/240_F_1699645284_cj6oEw8ClJAaii7aAzQItnYKW7VuJZh8.jpg" height="250px" width="350px">
+                <h3>Cherry</h3>
+                <p>&#8377;80/kg</p>
+                 <button class="button" onclick="AddToCard('Cherry',80)"> Add to Card</button>
+            </div>
+
+            <div class="Oragnic">
+                <img src="https://t4.ftcdn.net/jpg/14/38/75/99/240_F_1438759947_IoWGrTiZ6KlSG2deRmqIPnPeToMe8N9L.jpg" height="250px" width="350px">
+                <h3>Sapota</h3>
+                <p>&#8377;70/kg</p>
+                 <button class="button" onclick="AddToCard('Sapota',70)"> Add to Card</button>
+            </div>
+
+            <div class="Oragnic">
+                <img src="https://t3.ftcdn.net/jpg/16/08/82/38/240_F_1608823861_uHNKF7zrHjRZieurIcLOvKjV5exp56qo.jpg" height="250px" width="350px">
+                <h3>Pineapple</h3>
+                <p>&#8377;55/-</p>
+                 <button class="button" onclick="AddToCard('Pineapple',55)"> Add to Card</button>
+            </div>
+
+            <div class="Oragnic">
+                <img src="https://t4.ftcdn.net/jpg/15/71/23/33/240_F_1571233310_0UVnP5FS3aLWMmkVoFM6ggY7jXVgnM7r.jpg" height="250px" width="300px">
+                <h3>Papaya</h3>
+                <p>&#8377;36/-</p>
+                 <button class="button" onclick="AddToCard('Papaya',36)"> Add to Card</button>
+            </div>
+        
+
+            <div class="Oragnic">
+                <img src="https://t3.ftcdn.net/jpg/00/50/50/70/240_F_50507014_BiL29pNtSj2GNQIsRLXJMu3UBwJyNpiP.jpg" height="250px" width="350px">
+                <h3>Apple</h3>
+                <p>&#8377;65/kg</p>
+                 <button  class="button" onclick="AddToCard('Apple',65)"> Add to Card</button>
+            </div>
+
+            <div class="Oragnic">
+                <img src="https://t4.ftcdn.net/jpg/05/30/00/71/240_F_530007120_I9t0NKNS6DfeoSdyFONucV2tsuwc55kW.jpg" height="250px" width="350px">
+                <h3>Banana</h3>
+                <p>&#8377;45/kg</p>
+                 <button class="button" onclick="AddToCard('Banana',45)"> Add to Card</button>
+            </div>
+
+            <div class="Oragnic">
+                <img src="https://t3.ftcdn.net/jpg/15/39/94/46/240_F_1539944632_LHFQvPo1pPPGsm3virtHggBJds0VpbqK.jpg" height="250px" width="350px">
+                <h3>Guava</h3>
+                <p>&#8377;34/kg</p>
+                 <button class="button" onclick="AddToCard('Guava',34)"> Add to Card</button>
+            </div>  
+        </div>
+        <div class="card">
+         <a class="hyperlink" href="card.html"> Add to Card</a> 
+        </div>
+       </section>
+
+
+       <section id="About"  class="aboutus">
+       <div>
+        <h2 class="about"> .....!!!  ABOUT US !!!.....</h2>
+        <pre >
+        Welcome to Our Online Fruit Store, your trusted destination for 100% organic, farm-fresh fruits delivered straight to your doorstep. 🌿
+         We believe healthy living starts with natural food — that’s why our fruits are grown
+         <b> without harmful chemicals or pesticides,</b> ensuring purity and rich taste in every bite.<br>
+         From juicy mangoes 🥭 and crisp apples 🍏 to sweet bananas 🍌 and fresh berries 🍓 — all our fruits 
+         are handpicked daily and packed with care.
+         Enjoy <b>premium quality at lower prices</b> — because healthy eating should be affordable for everyone! 🍇✨<br>
+
+         <b><u>💚 What Makes Us Special:</u></b>
+
+        🌱 100% Organic & Pesticide-Free Fruits
+        🚜 Sourced Directly from Local Farms
+        📦 Hygienically Packed & Delivered Fresh
+        💰 Best Quality at Lower Prices
+        😊 Friendly Service & Fast Delivery
+
+         Our promise is simple — to provide you with fruits that are as fresh as nature
+         intended, grown with care and delivered with love.
+
+        Because for us, it’s not just about selling fruits — it’s about helping you live healthier, eat better, and feel happier every single day!
+        </pre>
+
+       </div>
+       </section>
+
+       <footer id="Contact"  class="footer">
+        
+            <div class="copyrights">
+                <p>&copy; 2025 Our Online Fruit Store. All Rights Reserved.</p>
+                <p>Fresh • Organic • Affordable</p> 
+            </div>
+
+            <div class="Contact">
+                <pre> 
+                    support :   <u>www.Organicfruitwebsit.com.</u><br>
+                    telephone_no  :   <u>9390877453.</u>
+                </pre>
+            </div>
+
+        
+       </footer>
+</body>
+</html>
